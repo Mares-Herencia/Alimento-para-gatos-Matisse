@@ -1,0 +1,272 @@
+/* ESTILOS PROPIOS DE MATISSE. Bootstrap se carga por separado. */
+:root {
+    --morado: #762b8c;
+    --morado-oscuro: #501768;
+    --lila: #f1eaf4;
+    --amarillo: #ffc629;
+    --gris: #85818a;
+    --gris-claro: #f2f2f3;
+    --blanco: #ffffff;
+}
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #49444d;
+    background: var(--blanco);
+    line-height: 1.5;
+}
+
+/* ENCABEZADO Y MENÚ */
+.encabezado {
+    background: var(--blanco);
+    border-bottom: 1px solid #eeeeee;
+    padding: 8px 4%;
+}
+.encabezado .navbar { padding-top: 4px; padding-bottom: 4px; }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--morado) !important;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.logo img { width: 38px; height: 38px; object-fit: contain; }
+.logo-texto { display: flex; flex-direction: column; line-height: 1.05; }
+.logo-texto strong { font-size: 20px; letter-spacing: .3px; }
+.logo-texto small { color: var(--gris); font-size: 8px; letter-spacing: 1px; }
+.encabezado .navbar-nav { gap: 10px; }
+.encabezado .nav-link { color: #514b55; font-size: 13px; padding: 9px 8px !important; }
+.encabezado .nav-link:hover,
+.encabezado .nav-link.activo { color: var(--morado); font-weight: bold; }
+.encabezado .navbar-toggler { border-color: #d9c8df; padding: 5px 8px; }
+.encabezado .navbar-toggler:focus { box-shadow: 0 0 0 .15rem #762b8c33; }
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background: var(--amarillo);
+    color: var(--morado-oscuro);
+    text-decoration: none;
+    border: 0;
+    padding: 9px 22px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background-color .2s ease;
+}
+.boton:hover { background: #edb51d; color: var(--morado-oscuro); }
+.enlace-morado { color: var(--morado); font-size: 13px; font-weight: bold; text-decoration: none; }
+.enlace-morado:hover { text-decoration: underline; }
+
+/* PORTADA DE INICIO */
+.portada {
+    width: 96%;
+    margin: 12px auto;
+    padding: 15px 3%;
+    background: var(--lila);
+    border-radius: 12px;
+}
+.portada-texto h4 { color: var(--morado); font-size: 13px; margin: 0 0 8px; }
+.portada-texto h1 { color: var(--morado); font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+.portada-texto p { color: #55515a; font-size: 14px; margin-bottom: 15px; }
+.portada-imagen img { display: block; width: 100%; height: 200px; object-fit: cover; border-radius: 9px; }
+
+/* BLOQUES INFORMATIVOS */
+.informacion { width: 96%; margin: 15px auto; }
+.bloque-informacion { padding: 10px; }
+.bloque-informacion h2, .proposito h2 { color: var(--morado); font-size: 21px; margin-bottom: 8px; }
+.bloque-informacion p, .proposito p { color: #68636c; font-size: 13px; margin-bottom: 10px; }
+.proposito { padding: 20px; background: var(--gris-claro); border-radius: 12px; }
+.proposito h2 { font-size: 19px; }
+
+/* PRODUCTOS DESTACADOS EN INICIO */
+.productos { width: 96%; margin: 15px auto 25px; }
+.productos > h2 { color: var(--morado); font-size: 21px; margin-bottom: 12px; }
+.tarjeta-producto {
+    display: block;
+    height: 100%;
+    padding: 8px;
+    background: var(--gris-claro);
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    transition: transform .2s ease;
+}
+.tarjeta-producto:hover { transform: translateY(-4px); }
+.tarjeta-producto img { display: block; width: 100%; height: 105px; object-fit: cover; border-radius: 7px; }
+.tarjeta-producto h3 { color: var(--morado); font-size: 12px; margin: 7px 0 2px; }
+.ver-catalogo { text-align: center; margin: 20px 0; }
+
+/* BANNERS DE PÁGINAS INTERNAS */
+.banner-pagina { background: var(--lila); text-align: center; padding: 35px 15px; }
+.banner-pagina h1 { color: var(--morado); font-size: 27px; font-weight: bold; margin: 0; }
+.banner-pagina p { color: var(--gris); font-size: 14px; margin: 8px 0 0; }
+
+/* CATÁLOGO */
+.catalogo-wireframe { max-width: 1050px; margin: 25px auto; }
+.producto-wireframe {
+    height: 100%;
+    border: 1px solid #aaa5ad;
+    padding: 12px;
+    background: var(--blanco);
+    display: flex;
+    flex-direction: column;
+}
+.producto-wireframe img { display: block; width: 100%; height: 170px; object-fit: contain; background: var(--blanco); margin-bottom: 8px; }
+.producto-wireframe h2 { color: #333; font-size: 17px; font-weight: normal; margin: 0 0 10px; }
+.producto-wireframe ul { padding-left: 20px; margin-bottom: 15px; flex-grow: 1; font-size: 13px; color: #555; }
+.producto-wireframe li { margin-bottom: 5px; }
+.boton-producto { display: block; text-align: center; border: 1px solid #555; border-radius: 5px; background: var(--blanco); color: #333; font-size: 13px; padding: 8px; }
+.boton-producto:hover { background: var(--amarillo); color: #333; }
+
+/* CÓMO CONSEGUIR MATISSE */
+.compras-contenido { max-width: 1050px; margin: 25px auto 35px; }
+.lista-puntos-venta { border: 1px solid #aaa5ad; padding: 20px; }
+.lista-puntos-venta > h2, .entrega-contenido h2, .consulta-disponibilidad h2 {
+    color: var(--morado); font-size: 19px; margin: 0 0 15px;
+}
+.punto-venta { margin-bottom: 17px; }
+.punto-venta:last-child { margin-bottom: 0; }
+.punto-venta h3 { color: #333; font-size: 15px; font-weight: bold; margin: 0 0 5px; }
+.punto-venta p, .entrega-contenido p, .consulta-disponibilidad p { color: #666; font-size: 13px; margin-bottom: 8px; }
+.entrega-contenido { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px; background: var(--gris-claro); border-radius: 10px; }
+.entrega-contenido h2 { margin-bottom: 0; }
+.entrega-contenido img { width: 100%; height: 205px; object-fit: cover; border: 1px solid #aaa; border-radius: 5px; }
+.consulta-disponibilidad { padding: 20px; background: var(--lila); border-radius: 10px; }
+.consulta-disponibilidad h2 { margin-bottom: 7px; }
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background: var(--morado-oscuro);
+    color: var(--blanco);
+    padding: 15px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+}
+.pie-pagina a { color: var(--blanco); text-decoration: none; margin-right: 10px; }
+.pie-pagina a:hover { color: var(--amarillo); }
+
+
+/* AJUSTES DE NAVEGACIÓN: lista semántica, sin viñetas ni solapamientos */
+.encabezado .navbar-nav { gap: 5px; list-style: none; margin: 0; padding-left: 0; }
+.encabezado .navbar-nav .nav-item { list-style: none; }
+.encabezado .nav-link { white-space: nowrap; font-size: 12px; padding: 8px 7px !important; }
+.encabezado .dropdown-menu { border: 1px solid #eee; border-radius: 9px; box-shadow: 0 5px 18px #00000012; padding: 7px; }
+.encabezado .dropdown-item { color: #514b55; font-size: 13px; border-radius: 6px; padding: 8px 11px; }
+.encabezado .dropdown-item:hover, .encabezado .dropdown-item:focus { color: var(--morado); background: var(--lila); }
+.encabezado .dropdown-toggle.activo { color: var(--morado); font-weight: bold; }
+@media (max-width: 1199.98px) {
+    .encabezado .navbar-nav { gap: 2px; padding-top: 8px; }
+    .encabezado .nav-link { white-space: normal; padding: 8px 4px !important; }
+}
+
+/* TABLETAS Y MÓVILES */
+@media (max-width: 991.98px) {
+    .encabezado .navbar-nav { gap: 2px; padding-top: 8px; }
+    .encabezado .nav-link { padding: 8px 4px !important; }
+}
+@media (max-width: 767.98px) {
+    .portada { padding: 18px; }
+    .portada-texto h1 { font-size: 25px; }
+    .portada-texto p { font-size: 12px; }
+    .portada-imagen img { height: 170px; }
+    .bloque-informacion h2, .proposito h2 { font-size: 18px; }
+    .bloque-informacion p, .proposito p { font-size: 12px; }
+    .proposito { padding: 17px; }
+    .productos > h2 { font-size: 19px; }
+    .catalogo-wireframe { margin-top: 20px; }
+    .producto-wireframe img { height: 190px; }
+    .compras-contenido { margin-top: 18px; }
+    .entrega-contenido img { height: 190px; }
+    .pie-pagina { flex-direction: column; text-align: center; gap: 8px; }
+    .pie-enlaces { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px 12px; }
+    .pie-pagina a { margin-right: 0; }
+}
+
+/* COMPATIBILIDAD TEMPORAL CON contacto.html ORIGINAL.
+   Esta página se actualizará en la siguiente tanda. */
+body > header:not(.encabezado) {
+    min-height: 75px;
+    padding: 12px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--blanco);
+    border-bottom: 1px solid #eeeeee;
+}
+body > header:not(.encabezado) > nav { display: flex; align-items: center; gap: 22px; }
+body > header:not(.encabezado) > nav a { color: #514b55; font-size: 13px; text-decoration: none; }
+body > header:not(.encabezado) > nav a:hover,
+body > header:not(.encabezado) > nav a.activo { color: var(--morado); font-weight: bold; }
+.menu-movil { display: none; }
+.contacto-wireframe { width: 90%; max-width: 900px; margin: 20px auto; border: 1px solid #777; padding: 30px 8%; }
+.contacto-wireframe form { width: 100%; }
+.campo-contacto { margin-bottom: 17px; }
+.campo-contacto label { display: block; color: #333; font-size: 14px; margin-bottom: 6px; }
+.campo-contacto input, .campo-contacto select, .campo-contacto textarea {
+    display: block; width: 100%; border: 1px solid #777; border-radius: 3px;
+    padding: 10px; background: white; font-family: Arial, Helvetica, sans-serif; font-size: 14px;
+}
+.campo-contacto textarea { height: 150px; resize: vertical; }
+.boton-enviar { display: block; margin: 20px auto; padding: 9px 35px; border: 1px solid #555; border-radius: 5px; background: white; color: #333; cursor: pointer; font-size: 14px; }
+.redes-contacto { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: 25px; }
+.redes-contacto a { color: #333; font-size: 25px; text-decoration: none; }
+@media (max-width: 600px) {
+    body > header:not(.encabezado) { min-height: 65px; padding: 10px 4%; }
+    body > header:not(.encabezado) > nav { display: none; }
+    .menu-movil { display: block; }
+    .menu-movil summary { background: var(--amarillo); color: var(--morado); border-radius: 50%; width: 35px; height: 35px; display: flex; justify-content: center; align-items: center; cursor: pointer; list-style: none; font-size: 20px; }
+    .menu-movil summary::-webkit-details-marker { display: none; }
+    .menu-movil nav { position: absolute; top: 65px; right: 15px; z-index: 10; background: white; padding: 18px; border-radius: 10px; box-shadow: 0 4px 15px #00000020; display: flex; flex-direction: column; align-items: flex-start; gap: 15px; }
+    .contacto-wireframe { width: 92%; padding: 22px 7%; }
+    .campo-contacto textarea { height: 130px; }
+}
+
+/* SEGUNDA TANDA: páginas informativas */
+.seccion-interna { max-width: 1100px; color: #5b5660; }
+.titulo-seccion { color: var(--morado); font-size: 24px; margin-bottom: 12px; }
+.seccion-interna p { font-size: 14px; line-height: 1.75; }
+.imagen-marca, .imagen-nutricion { width: 100%; max-height: 340px; object-fit: contain; border-radius: 10px; }
+.imagen-nutricion { object-fit: cover; }
+.bloque-farmina { padding: 22px; background: var(--gris-claro); border-radius: 12px; }
+.logo-farmina { width: min(100%, 250px); max-height: 180px; object-fit: contain; background: #fff; border-radius: 8px; }
+.introduccion-seccion { margin-bottom: 20px; }
+.acordeon-matisse .accordion-item { border-color: #e2d9e6; }
+.acordeon-matisse .accordion-button { color: var(--morado-oscuro); font-weight: 600; background: #faf8fb; }
+.acordeon-matisse .accordion-button:not(.collapsed) { color: var(--morado); background: var(--lila); box-shadow: none; }
+.acordeon-matisse .accordion-button:focus { border-color: #c9afd2; box-shadow: 0 0 0 .2rem #762b8c22; }
+.acordeon-matisse .accordion-body { font-size: 14px; line-height: 1.7; }
+.acordeon-matisse a { color: var(--morado); font-weight: 600; }
+.tarjeta-consejo { padding: 20px; background: var(--gris-claro); border-radius: 10px; }
+.tarjeta-consejo h3 { color: var(--morado); font-size: 18px; margin-bottom: 9px; }
+.tarjeta-consejo p { margin: 0; }
+.nota-veterinaria { padding: 16px 18px; border-left: 4px solid var(--amarillo); background: #fff9e8; color: #5c5360; font-size: 13px; }
+@media (max-width: 767.98px) { .titulo-seccion { font-size: 21px; } .seccion-interna p { font-size: 13px; } .logo-farmina { max-height: 140px; } }
+
+
+/* TERCERA TANDA: líneas de producto y contacto */
+.imagen-linea { width:100%; max-height:340px; object-fit:contain; background:#fff; border-radius:12px; }
+.tarjeta-etapa { background:var(--gris-claro); border-radius:12px; padding:22px; }
+.tarjeta-etapa h3 { color:var(--morado); font-size:19px; margin-bottom:9px; }
+.tarjeta-etapa p { margin:0; }
+.tarjeta-linea { overflow:hidden; border:1px solid #e6e1e8; border-radius:12px; background:#fff; box-shadow:0 2px 9px #32143b0d; }
+.tarjeta-linea > img { display:block; width:100%; height:210px; padding:12px; object-fit:contain; background:#fff; }
+.tarjeta-linea-cuerpo { padding:16px; }
+.tarjeta-linea-cuerpo h2 { color:var(--morado); font-size:18px; margin-bottom:9px; }
+.tarjeta-linea-cuerpo p { color:#625d66; font-size:13px; line-height:1.65; min-height:64px; }
+.imagen-pendiente { min-height:210px; padding:18px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px; text-align:center; color:var(--morado); background:var(--lila); border-bottom:1px dashed #b99ac5; }
+.imagen-pendiente span { font-weight:bold; }
+.imagen-pendiente small { color:#6f6574; font-size:11px; }
+.tarjeta-contacto { padding:25px; border-radius:12px; background:#fff; border:1px solid #e8e2eb; }
+.tarjeta-contacto-secundaria { background:var(--gris-claro); }
+.dato-contacto { display:flex; align-items:center; gap:14px; padding:16px; margin:20px 0; background:var(--lila); border-radius:10px; }
+.dato-contacto a { color:var(--morado); font-weight:bold; text-decoration:none; }
+.icono-contacto { color:var(--morado); font-size:25px; }
+.texto-pequeno { font-size:12px !important; color:var(--gris); }
+@media(max-width:767.98px) { .tarjeta-contacto { padding:19px; } .tarjeta-linea > img,.imagen-pendiente { min-height:180px; height:180px; } }
